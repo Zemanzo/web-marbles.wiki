@@ -1,0 +1,47 @@
+## Requirements
+### Software
+It should run on most operating systems that are capable of running Node.js, but the following have been tested:
+* Windows 10
+* Debian 9 (GNU/Linux)
+
+You will need [Node.js](https://nodejs.org/) and npm, which comes with node.
+ 
+### Hardware
+These are ballpark figures, but a recommended minimum would be the following (for a dedicated / virtual server):
+* 1 vCPU
+* 1GB RAM
+* 1GB storage
+* High bandwidth network (preferably gigabit)
+
+This will support up to 100 marbles on a decent sized map.
+
+The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & playercounts.
+
+## Download & run the project
+Start off by downloading or cloning this repository to any location on your device.
+
+Before you can run the project, you must first download any dependencies using the following command
+`npm install`. This will automatically download and install any required dependencies.
+
+### Configuration files
+You must also set up configuration files. The project comes with examples that you must copy over and remove the _example_-part of the filename from e.g. `config.example.js` becomes `config.js`.
+You must do so in the following locations:  
+* `\`  
+* `\public`
+
+Most variables are self explanatory.
+```
+NOTE: Not all variables are currently used.
+```
+### Running the project
+If you have followed all steps above, you should be ready to start the application! Start it using the following command: `npm start` or `node web-marbles.js` if you prefer. This will launch a web server on port `3004` (unless you have changed this in the config file) which you can reach at `localhost:3004` in the web browser of your liking.
+
+## Additional configuration
+### nginx
+To make sure websockets work when using [nginx](https://www.nginx.com/), add the following to your `location /` section:
+```
+proxy_http_version 1.1;
+proxy_set_header Upgrade $http_upgrade;
+proxy_set_header Connection "upgrade";
+proxy_set_header Host $host;
+```
