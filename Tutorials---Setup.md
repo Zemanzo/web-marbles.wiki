@@ -21,7 +21,7 @@ The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffi
 Start off by downloading or cloning this repository to any location on your device.
 
 Before you can run the project, you must first download any dependencies using the following command
-`npm install`. This will automatically download and install any required dependencies.
+`npm install`. This will automatically download and install any required dependencies. If you receive any errors during this step, please refer to the module that fails to install. (`better-sqlite3` will likely fail if you are installing it on Windows, [troubleshooting steps can be found here](https://github.com/JoshuaWise/better-sqlite3/blob/v5.0.1/docs/troubleshooting.md))
 
 ### Configuration files
 You must also set up configuration files. The project comes with examples that you must copy over and remove the _example_-part of the filename from e.g. `config.example.js` becomes `config.js`.
