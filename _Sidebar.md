@@ -1,4 +1,4 @@
 [[Home|home]]  
 [[Tutorials|Tutorials]]  
-\- [[Setup|Tutorials---Setup]]  
+\- [[Setup|Tutorials-―-setup]]  
 \- [[Editor|Tutorials---Editor]]  
