@@ -11,7 +11,8 @@ Use it, it will help you greatly.
 * Add spaces around operators. `let newvalue = 1 + 1 * value / arr[0] + (7 * 455);`
 * When using multiple brackets, add spaces and consider using newlines. `Math.sin( ( Math.PI / 180 ) * rad )`
 * Use `let` and `const`, avoid using `var`.
-* Files use 
+* Files have LF line endings.
+* Files end with a trailing newline.
 
 ## Code blocks
 * Code block curly brackets are preceded by a space.
