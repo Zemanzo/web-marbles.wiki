@@ -13,17 +13,17 @@ Use it, it will help you greatly.
 * Use `let` and `const`, avoid using `var`.
 
 ## Code blocks
-* Code block brackets are _not_ preceded by a space.
+* Code block curly brackets are preceded by a space.
 > ```js
-> function myFunction(){
->     if (foo){
+> function myFunction() {
+>     if (foo) {
 >         ...
 >    }
 > }
 > ```
 * The last closing bracket before other code is followed by an empty newline.
 > ```js
-> function myFunction(){
+> function myFunction() {
 >     ...
 > }
 > 
@@ -40,7 +40,7 @@ Use it, it will help you greatly.
 * For single line `if`s, keep them in a single line `if(bool) myFunction();`.
 * For `if else` constructions, keep `else` on the same line as the closing bracket of the corresponding `if`.
 > ```js
-> if (foo){
+> if (foo) {
 >     ...
 > } else if (bar) {
 >     ...
