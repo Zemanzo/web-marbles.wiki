@@ -1,7 +1,10 @@
-# ESlint
+# JavaScript
+ES2018
+
+## ESlint
 Use it, it will help you greatly.
 
-# General
+## General
 * Tabs for indentation.
 * Double quotes for strings. `"Can't handle the foo"`
 * Use `template strings` `` `string ${value}` `` instead of concatenating such as `"string " + value`.
@@ -9,7 +12,7 @@ Use it, it will help you greatly.
 * When using multiple brackets, add spaces and consider using newlines. `Math.sin( ( Math.PI / 180 ) * rad )`
 * Use `let` and `const`, avoid using `var`.
 
-# Code blocks
+## Code blocks
 * Code block brackets are _not_ preceded by a space.
 > ```js
 > function myFunction(){
@@ -52,7 +55,7 @@ Use it, it will help you greatly.
 >     .finally(...);
 > ```
 
-# Asynchronous code
+## Asynchronous code
 * Promises and async/await functions are preferred over callbacks.
 
 # CSS
@@ -92,3 +95,10 @@ Use it, it will help you greatly.
 > #marble {
 >     ...
 > ```
+* Multiple selectors should be on multiple lines (1 each)
+> ```css
+> .vaporwave h1,
+> .vaporwave h2,
+> #marble:active {
+>    ...
+> }
