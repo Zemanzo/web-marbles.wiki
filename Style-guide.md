@@ -7,7 +7,7 @@ Use it, it will help you greatly.
 ## General
 * Tabs for indentation.
 * Double quotes for strings. `"Can't handle the foo"`
-* Use `template strings` `` `string ${value}` `` instead of concatenating such as `"string " + value`.
+* Use template strings `` `string ${value}` `` instead of concatenating such as `"string " + value`.
 * Add spaces around operators. `let newvalue = 1 + 1 * value / arr[0] + (7 * 455);`
 * When using multiple brackets, add spaces and consider using newlines. `Math.sin( ( Math.PI / 180 ) * rad )`
 * Use `let` and `const`, avoid using `var`.
