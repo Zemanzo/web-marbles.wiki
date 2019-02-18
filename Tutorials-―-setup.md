@@ -4,7 +4,7 @@ It should run on most operating systems that are capable of running Node.js, but
 * Windows 10
 * Debian 9 (GNU/Linux)
 
-You will need [Node.js](https://nodejs.org/) and npm, which comes with node.
+You will need [Node.js](https://nodejs.org/) and the [yarn](https://yarnpkg.com/) package manager.
  
 ### Hardware
 These are ballpark figures, but a recommended minimum would be the following (for a dedicated / virtual server):
@@ -21,7 +21,7 @@ The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffi
 Start off by downloading or cloning this repository to any location on your device.
 
 Before you can run the project, you must first download any dependencies using the following command
-`npm install`. This will automatically download and install any required dependencies. If you receive any errors during this step, please refer to the module that fails to install. (`better-sqlite3` will likely fail if you are installing it on Windows, [troubleshooting steps can be found here](https://github.com/JoshuaWise/better-sqlite3/blob/v5.0.1/docs/troubleshooting.md))
+`yarn`. This will automatically download and install any required dependencies. If you receive any errors during this step, please refer to the module that fails to install. (`better-sqlite3` will likely fail if you are installing it on Windows, [troubleshooting steps can be found here](https://github.com/JoshuaWise/better-sqlite3/blob/v5.0.1/docs/troubleshooting.md))
 
 ### Configuration files
 You must also set up configuration files. The project comes with examples that you must copy over and remove the _example_-part of the filename from e.g. `config.example.js` becomes `config.js`.
@@ -34,7 +34,7 @@ Most variables are self explanatory.
 NOTE: Not all variables are currently used.
 ```
 ### Running the project
-If you have followed all steps above, you should be ready to start the application! Start it using the following command: `npm start` or `node web-marbles.js` if you prefer. This will launch a web server on port `3004` (unless you have changed this in the config file) which you can reach at `localhost:3004` in the web browser of your liking.
+If you have followed all steps above, you should be ready to start the application! Start it using the following command: `yarn start` or `node web-marbles.js` if you prefer. This will launch a web server on port `3004` (unless you have changed this in the config file) which you can reach at `localhost:3004` in the web browser of your liking.
 
 ## Additional configuration
 ### nginx
