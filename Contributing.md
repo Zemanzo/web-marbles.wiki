@@ -5,7 +5,7 @@ If you wish to contribute to this project, be sure to follow these steps:
   * `feature/<short-description>` for new features / major revisions / anything that doesn't fit the patch category.
 * Once done with a patch / feature do **not** add more commits to that branch unless it needs revision.  
 *(Pull requests are not repository state snapshots, any change you do in that branch will be included in the pull request).*
-* Make sure you adhere to the [style guide](https://github.com/Zemanzo/web-marbles/wiki/Style-guide).
+* Make sure you adhere to the [[style guide]].
 * Don't include build files in pull requests.
 * If some GitHub issue is relevant to patch / feature, it's good to mention the issue number (e.g. `#42`) in the pull request to get cross-reference in GitHub web interface.
 * If you add assets (like textures, models, sounds, etc), make sure they have a proper license allowing for their use here (less restrictive the better).
