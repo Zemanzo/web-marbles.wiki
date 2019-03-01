@@ -11,14 +11,18 @@ Use it, it will help you greatly.
 * Add spaces around operators. `let newvalue = 1 + 1 * value / arr[0] + (7 * 455);`
 * When using multiple brackets, add spaces and consider using newlines. `Math.sin( ( Math.PI / 180 ) * rad )`
 * Use `let` and `const`, avoid using `var`.
-* Files have LF line endings.
 * Files end with a trailing newline.
 
 ## Naming conventions
 Use short yet readable names. If there is a common abbreviation that you want to use, you are allowed to use it. Don't use abbreviations which need a context to be understood properly.
 
 * For variables and function names, use **camelCase**.
+* For constructors, use **TitleCase**.
 * For files and folders, use **lowercase-and-hyphens**.
+
+## Objects
+* Use object literals over `new Object()`.
+* Prevent adding properties outside of the literal/constructor whenever possible. Define the methods on the prototype.
 
 ## Code blocks
 * Code block curly brackets are preceded by a space.
