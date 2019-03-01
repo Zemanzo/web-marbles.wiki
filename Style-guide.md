@@ -14,6 +14,12 @@ Use it, it will help you greatly.
 * Files have LF line endings.
 * Files end with a trailing newline.
 
+## Naming conventions
+Use short yet readable names. If there is a common abbreviation that you want to use, you are allowed to use it. Don't use abbreviations which need a context to be understood properly.
+
+* For variables and function names, use **camelCase**.
+* For files and folders, use **lowercase-and-hyphens**.
+
 ## Code blocks
 * Code block curly brackets are preceded by a space.
 > ```js
