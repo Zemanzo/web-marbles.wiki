@@ -3,3 +3,4 @@ Welcome to the web-marbles wiki! Here you will find the documentation for this a
 
 * [[Tutorials|tutorials]]
 * [[Style guide|style guide]]
+* [[Contributing|contributing]]
