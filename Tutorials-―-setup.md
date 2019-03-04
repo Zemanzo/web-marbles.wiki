@@ -45,3 +45,26 @@ proxy_set_header Upgrade $http_upgrade;
 proxy_set_header Connection "upgrade";
 proxy_set_header Host $host;
 ```
+
+For production, here's an example of the entire configuration file used by me:
+```
+server {
+	listen 80;
+	client_max_body_size 64M;
+	server_name _;
+	access_log /var/log/nginx/domain1.access.log;
+	location / {
+		if ($http_upgrade = "websocket") {
+			proxy_pass http://127.0.0.1:3014;
+		}
+
+		if ($http_upgrade != "websocket") {
+			proxy_pass http://127.0.0.1:3004;
+		}
+		proxy_http_version 1.1;
+		proxy_set_header Upgrade $http_upgrade;
+		proxy_set_header Connection "upgrade";
+		proxy_set_header Host $host;
+	}
+}
+```
