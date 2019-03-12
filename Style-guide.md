@@ -26,9 +26,9 @@ Use short yet readable names. If there is a common abbreviation that you want to
 * When using a constructor, define the methods on the prototype.
 * With the exception of prototype, prevent defining new properties outside of the literal/constructor whenever possible. This allows for an easy overview of an object's properties.
 * When using object literal notation, define variables at the top and functions at the bottom.
-* Consider using the module pattern:
+* Consider using the following module pattern, which prevents access to private members from outside the module:
 > ```js
-> let myModule = (function(param) {
+> let myModule = function() {
 >     let _privateVar = 0;
 > 
 >     let _privateMethod = function( foo ) {
@@ -43,7 +43,7 @@ Use short yet readable names. If there is a common abbreviation that you want to
 >             _privateMethod(`private var = ${_privateVar}`);
 >         }
 >     };
-> })();
+> };
 > ```
 
 ## Code blocks
