@@ -43,7 +43,7 @@ Use short yet readable names. If there is a common abbreviation that you want to
 >             _privateMethod(`private var = ${_privateVar}`);
 >         }
 >     };
-> };
+> }();
 > ```
 
 ## Code blocks
