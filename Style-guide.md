@@ -33,7 +33,7 @@ Use short yet readable names. If there is a common abbreviation that you want to
 > 
 >     let _privateMethod = function( foo ) {
 >         console.log( foo );
->     }
+>     };
 > 
 >     return {
 >         publicVar: 42,
