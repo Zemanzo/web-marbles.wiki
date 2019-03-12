@@ -22,7 +22,7 @@ Use short yet readable names. If there is a common abbreviation that you want to
 * For files and folders, use **lowercase-and-hyphens**.
 
 ## Objects
-* Use object literals `(let object = {})` over `let object = new Object()`.
+* Use object literals `(let object = {})` over `new Object()`.
 * When using a constructor, define the methods on the prototype.
 * With the exception of prototype, prevent defining new properties outside of the literal/constructor whenever possible. This allows for an easy overview of an object's properties.
 * When using object literal notation, define variables at the top and functions at the bottom.
