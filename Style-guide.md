@@ -28,7 +28,7 @@ Use short yet readable names. If there is a common abbreviation that you want to
 * When using object literal notation, define variables at the top and functions at the bottom.
 * Consider using the module pattern:
 > ```js
-> var myModule = (function(param) {
+> let myModule = (function(param) {
 >     let _privateVar = 0;
 > 
 >     let _privateMethod = function( foo ) {
@@ -39,8 +39,8 @@ Use short yet readable names. If there is a common abbreviation that you want to
 >         publicVar: 42,
 > 
 >         publicMethod: function() {
->             privateVar++;
->             privateMethod(`private var = ${privateVar}`);
+>             _privateVar++;
+>             _privateMethod(`private var = ${_privateVar}`);
 >         }
 >     };
 > })();
