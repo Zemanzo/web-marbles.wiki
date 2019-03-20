@@ -24,10 +24,11 @@ Before you can run the project, you must first download any dependencies using t
 `yarn`. This will automatically download and install any required dependencies. If you receive any errors during this step, please refer to the module that fails to install. (`better-sqlite3` will likely fail if you are installing it on Windows, [troubleshooting steps can be found here](https://github.com/JoshuaWise/better-sqlite3/blob/v5.0.1/docs/troubleshooting.md))
 
 ### Configuration files
-You must also set up configuration files. The project comes with examples that you must copy over and remove the _example_-part of the filename from e.g. `config.example.js` becomes `config.js`.
+You must also set up configuration files. The project comes with examples that you must copy over and remove the _example_-part of the filename from e.g. `config.user.example.js` becomes `config.user.js`.
 You must do so in the following locations:  
-* `\`  
-* `\public`
+* `\src\server`
+
+You can also change the values in `\src\client\config.js` to your liking.
 
 Most variables are self explanatory.
 ```
