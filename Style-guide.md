@@ -4,6 +4,7 @@
   * Google Chrome
   * Apple Safari
 * **Never** use inline JavaScript in HTML. It's harder to maintain and reduces [CSP](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) effectiveness.
+* For the same reason, also avoid writing scripts and styles directly in HTML.
 * Readability and efficiency go hand in hand. Carefully consider which is more important in your case.
 
 # JavaScript
