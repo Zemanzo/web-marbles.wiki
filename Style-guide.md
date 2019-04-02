@@ -1,3 +1,11 @@
+# General
+* We aim to support the **current stable** versions of the following browsers:
+  * Mozilla Firefox
+  * Google Chrome
+  * Apple Safari
+* **Never** use inline JavaScript in HTML. It's harder to maintain and reduces [CSP](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) effectiveness.
+* Readability and efficiency go hand in hand. Carefully consider which is more important in your case.
+
 # JavaScript
 ES2018
 
