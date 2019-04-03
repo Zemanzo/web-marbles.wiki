@@ -99,7 +99,9 @@ Use short yet readable names. If there is a common abbreviation that you want to
 > ```
 
 ## Asynchronous code
-* Promises and async/await functions are preferred over callbacks.
+* Prefer the use of `Promise` over callbacks.
+* If a `Promise` can reject, ensure that rejection is handled appropriately.
+* Avoid blocking the server's main thread as much as possible, in order to keep the server responsive.
 
 # CSS
 * **Don't you dare to ever use** `!imporant`**.**
