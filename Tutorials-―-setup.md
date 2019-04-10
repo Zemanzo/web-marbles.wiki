@@ -39,12 +39,11 @@ If you have followed all steps above, you should be ready to start the applicati
 
 ## Additional configuration
 ### nginx
-To make sure websockets work when using [nginx](https://www.nginx.com/), add the following to your `location /` section:
+To make sure websockets work correctly when using [nginx](https://www.nginx.com/), add the following to your `location /` section:
 ```
 proxy_http_version 1.1;
+proxy_read_timeout 3600s;
 proxy_set_header Upgrade $http_upgrade;
 proxy_set_header Connection "upgrade";
 proxy_set_header Host $host;
 ```
-
-You should avoid routing the websockets over nginx. Create an open port for them instead.
