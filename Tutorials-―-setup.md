@@ -26,9 +26,8 @@ Before you can run the project, you must first download any dependencies using t
 ### Configuration files
 You must also set up configuration files. The project comes with examples that you must copy over and remove the _example_-part of the filename from e.g. `config.user.example.js` becomes `config.user.js`.
 You must do so in the following locations:  
-* `\src\server`
-
-You can also change the values in `\src\client\config.js` to your liking.
+* `\src\server` 
+* `\src\client`
 
 Most variables are self explanatory.
 ```
