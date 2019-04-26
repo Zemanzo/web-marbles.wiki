@@ -34,7 +34,7 @@ Most variables are self explanatory.
 NOTE: Not all variables are currently used.
 ```
 ### Running the project
-If you have followed all steps above, you should be ready to start the application! Start it using the following command: `yarn start` or `node web-marbles.js` if you prefer. This will launch a web server on port `3004` (unless you have changed this in the config file) which you can reach at `localhost:3004` in the web browser of your liking.
+If you have followed all steps above, you should be ready to start the application! Start it using the following command: `yarn start`. This will launch a web server on port `3004` (unless you have changed this in the config file) which you can reach at `localhost:3004` in the web browser of your liking.
 
 ## Additional configuration
 ### nginx
