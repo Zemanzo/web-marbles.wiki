@@ -17,6 +17,12 @@ This will support up to 100 marbles on a decent sized map.
 
 The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & playercounts.
 
+### API
+Currently, the Discord API is a required dependency to be able to run the project. We are looking to make this optional later on (see [#125](https://github.com/Zemanzo/web-marbles/issues/125)). You can create and configure your project here: https://discordapp.com/developers/applications/  
+Be sure to add the following to your OAuth2 redirects:
+
+![http://localhost:3004/chat](https://cdn.discordapp.com/attachments/328153306838859786/572340385058127879/unknown.png)
+
 ## Download & run the project
 Start off by downloading or cloning this repository to any location on your device.
 
@@ -29,10 +35,16 @@ You must do so in the following locations:
 * `\src\server` 
 * `\src\client`
 
-Most variables are self explanatory.
+Most variables are self explanatory.  
+For the server configuration specifically, most Discord values are required.
 ```
 NOTE: Not all variables are currently used.
 ```
+
+### Building scripts
+As an additional step, client scripts are bundled using webpack. There are several benefits to doing this, but explaining those is out of the scope of this tutorial. Simply run `yarn build` to bundle all client scripts.  
+You will need to run this every time you change a client script and wish to test your changes.
+
 ### Running the project
 If you have followed all steps above, you should be ready to start the application! Start it using the following command: `yarn start`. This will launch a web server on port `3004` (unless you have changed this in the config file) which you can reach at `localhost:3004` in the web browser of your liking.
 
