@@ -20,6 +20,7 @@ Use it, it will help you greatly.
 * Add spaces around operators. `let newvalue = 1 + 1 * value / arr[0] + (7 * 455);`
 * When using multiple brackets, add spaces and consider using newlines. `Math.sin( ( Math.PI / 180 ) * rad )`
 * Use `let` and `const`, avoid using `var`.
+* When initializing a variable without setting it immediately, set it to `null`. This allows to differentiate between initialized (`null`) variables and non-initialized variables (`undefined`).
 * Files end with a trailing newline.
 
 ## Naming conventions
