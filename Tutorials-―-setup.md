@@ -3,6 +3,7 @@
 It should run on most operating systems that are capable of running Node.js, but the following have been tested:
 * Windows 10
 * Debian 9 (GNU/Linux)
+* Fedora 30 (GNU/Linux)
 
 You will need [Node.js](https://nodejs.org/) and the [yarn](https://yarnpkg.com/) package manager.
  
