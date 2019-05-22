@@ -18,8 +18,8 @@ This will support up to 100 marbles on a decent sized map.
 
 The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & playercounts.
 
-### API
-Currently, the Discord API is a required dependency to be able to run the project. We are looking to make this optional later on (see [#125](https://github.com/Zemanzo/web-marbles/issues/125)). You can create and configure your project here: https://discordapp.com/developers/applications/  
+### Discord API
+The Discord API is optional for development (`config.discord.enabled`), but we would recommend setting it up for the full experience. You can create and configure your project here: https://discordapp.com/developers/applications/  
 Be sure to add the following to your OAuth2 redirects:
 
 ![http://localhost:3004/chat](https://cdn.discordapp.com/attachments/328153306838859786/572340385058127879/unknown.png)
