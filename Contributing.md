@@ -12,3 +12,5 @@ If you wish to contribute to this project, be sure to follow these steps:
 * On your own branch, `git fetch`, `git rebase master` and resolve any conflicts before submitting your pull request.
 * Create a pull request with your branch.
 * If the request is merged, delete your branch.
+
+It might look like much, but fear not! We're happy to lend a hand if you get stuck or make a mistake. After all, we're all still learning here.
