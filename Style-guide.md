@@ -104,6 +104,10 @@ Use short yet readable names. If there is a common abbreviation that you want to
 * If a `Promise` can reject, ensure that rejection is handled appropriately.
 * Avoid blocking the server's main thread as much as possible, in order to keep the server responsive.
 
+## Events
+* Handling events should always be done through `.addEventListener( ... )` to avoid overwriting formerly set event handlers.
+* When an event becomes obsolete, remove it with `.removeEventListener( ... )` so no memory is leaked.
+
 # CSS
 * **Don't you dare to ever use** `!imporant`**.**
 * Add a space after the property key. `color: white;`
