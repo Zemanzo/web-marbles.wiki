@@ -20,6 +20,7 @@ Use it, it will help you greatly.
 * Add spaces around operators. `let newvalue = 1 + 1 * value / arr[0] + (7 * 455);`
 * When using multiple brackets, add spaces and consider using newlines. `Math.sin( ( Math.PI / 180 ) * rad )`
 * Use `let` and `const`, avoid using `var`.
+* For enums, consider defining a `.json` containing `const` variables.
 * When initializing a variable without setting it immediately, set it to `null`. This allows to differentiate between initialized (`null`) variables and non-initialized variables (`undefined`).
 * Files end with a trailing newline.
 
@@ -29,6 +30,7 @@ Use short yet readable names. If there is a common abbreviation that you want to
 * For variables and function names, use **camelCase**.
 * For constructors, use **TitleCase**.
 * Variables and functions that are considered private start with an **_underscore**.
+* For variable constants, use **CAPITAL_LETTERS**.
 * For files and folders, use **lowercase-and-hyphens**.
 
 ## Objects
