@@ -4,6 +4,7 @@ It should run on most operating systems that are capable of running Node.js, but
 * Windows 10
 * Debian 9 (GNU/Linux)
 * Fedora 30 (GNU/Linux)
+* Manjaro 18.1 (GNU/Linux)
 
 You will need [Node.js](https://nodejs.org/) and the [yarn](https://yarnpkg.com/) package manager.
  
@@ -16,7 +17,7 @@ These are ballpark figures, but a recommended minimum would be the following (fo
 
 This will support up to 100 marbles on a decent sized map.
 
-The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & playercounts.
+The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & player counts.
 
 ### Discord API
 The Discord API is optional for development (`config.discord.enabled`), but we would recommend setting it up for the full experience. You can create and configure your project here: https://discordapp.com/developers/applications/  
