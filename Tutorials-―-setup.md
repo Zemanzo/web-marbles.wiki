@@ -17,7 +17,8 @@ These are ballpark figures, but a recommended minimum would be the following (fo
 
 This will support up to 100 marbles on a decent sized map.
 
-The minimum price droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & player counts.
+The $4 droplet does not seem to have enough memory to run it, unfortunately.
+The $6 droplet on [DigitalOcean](https://www.digitalocean.com/) suffices, but more CPU and RAM are welcome for larger maps & player counts.
 
 ### Discord API
 The Discord API is optional for development (`config.discord.enabled`), but we would recommend setting it up for the full experience. You can create and configure your project here: https://discordapp.com/developers/applications/  
